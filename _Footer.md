@@ -1,0 +1,1 @@
+[Репозиторий frontend проекта](https://github.com/Czertilla/TASKraken-frontend)
