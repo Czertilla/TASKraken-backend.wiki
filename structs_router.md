@@ -8,18 +8,6 @@ structs_router = APIRouter(prefix="/struct", tags=["structures"])
 
 ## regist_organization
 
-@roles.get("/{target_id}")
-
-asyncdefget_role_page(
-
-    user: Annotated[UserORM, Depends(get_verified)],
-
-    uow: RoleUOWDep,
-
-    request: Annotated[SGetRolePageRequest, Depends()]
-
-) -> SRoleInfo | SRolePage | SRoleCheckResponce:
-
 ```python
 @structs_router.post("/regist")
 async def regist_organization(
@@ -37,4 +25,4 @@ async def regist_organization(
 | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | user               | модель класса[UserORM](), автоматически заполняется с помощью [fastapi_users]()                                                                                                    |
 | uow                | Автоматически определяемым объект класса[StructUOW ]()для работы с Репозиториями, необходимыми для регистрации организации |
-| organization_blank | Данные из формы регистрации организации. Соответсвуют схеме [SRegistOrganization]()                                                                                    |
+| organization_blank | Данные из формы регистрации организации. Соответсвуют схеме[SRegistOrganization]()                                                                                      |
